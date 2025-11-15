@@ -8,6 +8,9 @@ while num >0 and num <10 :
     num +=1
     print(num)
 
+while n%5 ==0 :
+    n +=num
+    print(n)
 
 
 
